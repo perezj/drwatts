@@ -6,10 +6,12 @@
 <title>Volts &amp; Watts Electrical | Commercial &amp; Residential Electrician in Naperville, IL</title>
 <meta name="description" content="Licensed and bonded electricians with 20+ years of experience. Commercial maintenance and repair for restaurants, warehouses, retail and gas stations, plus residential service across Naperville and the western suburbs. Call (312) 545-4972.">
 <meta name="theme-color" content="#101418">
+<link rel="canonical" href="https://voltsandwatts.net/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Volts &amp; Watts Electrical — Naperville &amp; Western Suburbs">
 <meta property="og:description" content="Power for the places that can't go dark. Commercial &amp; residential electrical, licensed and bonded. Call (312) 545-4972.">
-<meta property="og:image" content="assets/og.jpg">
+<meta property="og:url" content="https://voltsandwatts.net/">
+<meta property="og:image" content="https://voltsandwatts.net/assets/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/favicon.png" type="image/png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -19,9 +21,11 @@
 {
   "@context": "https://schema.org",
   "@type": "Electrician",
+  "@id": "https://voltsandwatts.net/#business",
   "name": "Volts & Watts Electrical Services",
+  "url": "https://voltsandwatts.net/",
   "telephone": "+1-312-545-4972",
-  "image": "assets/og.jpg",
+  "image": "https://voltsandwatts.net/assets/og.jpg",
   "description": "Licensed and bonded residential and commercial electrical services with 20+ years of experience.",
   "areaServed": ["Naperville, IL", "Plainfield, IL", "Wheaton, IL", "Lisle, IL", "Aurora, IL", "Oswego, IL", "Woodridge, IL", "Glen Ellyn, IL", "Will County, IL"],
   "knowsAbout": ["EV charging station installation", "Electrical panel upgrades", "Generator installation", "Electrical troubleshooting", "Lighting installation", "Commercial electrical maintenance"]
@@ -221,7 +225,26 @@
 
   .mbar { display: none; }
 
+  /* panel upgrades feature */
+  .pfeat { background: var(--bg-2); border-bottom: 1px solid var(--line); padding: 84px 0; }
+  .pfeat-grid { display: grid; grid-template-columns: 1.2fr .8fr; gap: 56px; align-items: center; }
+  .pfeat h2 { font-size: clamp(38px, 5vw, 62px); margin: 14px 0 18px; }
+  .pfeat p { color: #c3ccd5; font-size: 18px; max-width: 600px; margin: 0 0 22px; }
+  .pfeat-links { display: flex; flex-wrap: wrap; gap: 10px; list-style: none; padding: 0; margin: 0 0 30px; }
+  .pfeat-links a { display: inline-block; border: 1px solid var(--line); padding: 6px 12px; text-decoration: none; font: 500 13px "IBM Plex Mono"; letter-spacing: .04em; text-transform: uppercase; color: var(--muted); }
+  .pfeat-links a:hover { border-color: var(--gold); color: var(--text); }
+  .pfeat .ctas { display: flex; flex-wrap: wrap; gap: 12px; }
+  .pfeat-art { padding: 48px; display: flex; align-items: center; justify-content: center; min-height: 280px; background: #0a0d10; }
+  .pfeat-art svg { width: 120px; height: 120px; color: var(--gold); }
+  .fguides { flex-basis: 100%; display: flex; flex-wrap: wrap; gap: 8px 22px; border-top: 1px solid var(--line); padding-top: 18px; order: -1; }
+  .fguides a { color: var(--text); text-decoration: none; }
+  .fguides a:hover { color: var(--gold); }
+
+  @media (max-width: 1280px) {
+    .nav ul a { padding: 0 12px; }
+  }
   @media (max-width: 1080px) {
+    .pfeat-grid { grid-template-columns: minmax(0, 1fr); gap: 32px; }
     .nav ul { display: none; }
     .hero .wrap { grid-template-columns: minmax(0, 1fr); }
     .hero .copy { padding: 64px 0 24px; border-right: 0; }
@@ -243,6 +266,8 @@
   }
   @media (max-width: 640px) {
     .wrap { padding: 0 16px; }
+    .pfeat { padding: 56px 0; }
+    .pfeat-art { min-height: 200px; padding: 32px; }
     .util .links { display: none; }
     .util .wrap { font-size: 12px; }
     .nav .cta { padding: 0 14px; font-size: 15px; }
@@ -284,7 +309,7 @@
   }
 </style>
 </head>
-<body>
+<body data-page-source="home">
 <a class="skip" href="#main">Skip to content</a>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -315,6 +340,7 @@
     <ul>
       <li><a href="#commercial">Commercial</a></li>
       <li><a href="#services">Services</a></li>
+      <li><a href="/panel-upgrades/">Panel Upgrades</a></li>
       <li><a href="#about">About</a></li>
       <li><a href="#fleet">The Fleet</a></li>
       <li><a href="#areas">Areas</a></li>
@@ -360,6 +386,28 @@
   </div>
 </nav>
 
+<section class="pfeat" id="panel-upgrades" aria-labelledby="pfeat-title">
+  <div class="wrap">
+    <div class="pfeat-grid">
+      <div>
+        <div class="mono">Featured · Panel Upgrades</div>
+        <h2 id="pfeat-title">Outgrown your electrical panel?</h2>
+        <p>Frequent breaker trips, dimming lights, or a panel that can't handle an EV charger, heat pump or addition. We run the load calculation, handle the permit, coordinate with your electric utility and label every breaker. Serving Naperville and the western suburbs.</p>
+        <ul class="pfeat-links">
+          <li><a href="/panel-upgrades/cost/">Cost guide</a></li>
+          <li><a href="/panel-upgrades/signs-you-need-an-upgrade/">Signs you need one</a></li>
+          <li><a href="/panel-upgrades/100-amp-vs-200-amp/">100 vs 200 amp</a></li>
+        </ul>
+        <div class="ctas">
+          <a class="btn btn-gold" href="/panel-upgrades/"><svg><use href="#i-panel"/></svg>Explore Panel Upgrades</a>
+          <a class="btn btn-line" href="tel:+13125454972"><svg><use href="#i-phone"/></svg>Call (312) 545-4972</a>
+        </div>
+      </div>
+      <div class="frame pfeat-art" aria-hidden="true"><svg><use href="#i-panel"/></svg><span class="tag"><b>Labeled</b> · every circuit</span></div>
+    </div>
+  </div>
+</section>
+
 <div class="ticker" role="marquee" aria-label="Whatever's wired, we've got it. No short circuits, no shortcuts.">
   <div class="track" aria-hidden="true">
     <span>Whatever's wired, we've got it<i>⚡</i>No short circuits. No shortcuts<i>⚡</i>Ohm sweet ohm<i>⚡</i>Let us conduct the work<i>⚡</i>Bright ideas, wired right<i>⚡</i>Resistance is futile<i>⚡</i>Stay grounded<i>⚡</i></span>
@@ -395,7 +443,7 @@
     </div>
     <div class="svc-list">
       <a class="svc-row" href="#estimate"><span class="n">SVC-01</span><svg><use href="#i-search"/></svg><h3>Troubleshooting</h3><p>Tripping breakers, dead circuits, mystery flicker. We find the fault — not someone to blame.</p><span class="arr">→</span></a>
-      <a class="svc-row" href="#estimate"><span class="n">SVC-02</span><svg><use href="#i-panel"/></svg><h3>Panel Upgrades</h3><p>Out with the old, in with a functional, risk free capacity. Load calculations and dedicated circuits done right.</p><span class="arr">→</span></a>
+      <a class="svc-row" href="/panel-upgrades/"><span class="n">SVC-02</span><svg><use href="#i-panel"/></svg><h3>Panel Upgrades</h3><p>Out with the old, in with a functional, risk free capacity. Load calculations and dedicated circuits done right.</p><span class="arr">→</span></a>
       <a class="svc-row" href="#estimate"><span class="n">SVC-03</span><svg><use href="#i-ev"/></svg><h3>EV Charging</h3><p>Your car's new favorite outlet. Home and commercial charging station installs.</p><span class="arr">→</span></a>
       <a class="svc-row" href="#estimate"><span class="n">SVC-04</span><svg><use href="#i-bulb"/></svg><h3>Lighting</h3><p>Lighting things up, inside and out — repairs, upgrades and new installs.</p><span class="arr">→</span></a>
       <a class="svc-row" href="#estimate"><span class="n">SVC-05</span><svg><use href="#i-home"/></svg><h3>Remodel Electrical</h3><p>Kitchens, basements, baths and bedrooms — wired for how you actually live.</p><span class="arr">→</span></a>
@@ -500,6 +548,7 @@
 <footer>
   <div class="wrap">
     <a class="brand" href="#top"><span class="badge" aria-hidden="true"></span><span class="name">Volts &amp; Watts<small>ELECTRICAL SERVICES</small></span></a>
+    <nav class="fguides" aria-label="Panel upgrade pages"><a href="/panel-upgrades/">Panel Upgrades</a><a href="/panel-upgrades/cost/">Panel Upgrade Cost</a><a href="/panel-upgrades/signs-you-need-an-upgrade/">Signs You Need One</a><a href="/panel-upgrades/100-amp-vs-200-amp/">100 vs 200 Amp</a></nav>
     <span class="tagline">Stay grounded ⚡</span>
     <span>Licensed &amp; Bonded · Naperville, IL · <a href="tel:+13125454972" style="color:var(--gold);text-decoration:none;font-weight:600">(312) 545-4972</a></span>
   </div>
@@ -559,7 +608,7 @@
         });
         if (!response.ok) throw new Error('Unable to save your request. Please call us at (312) 545-4972.');
         if (typeof gtag === 'function') {
-          gtag('event', 'generate_lead', { method: via, service: d.get('service') || 'unspecified' });
+          gtag('event', 'generate_lead', { method: via, service: d.get('service') || 'unspecified', page_source: document.body.getAttribute('data-page-source') || 'home' });
         }
         if (via === 'email') {
           form.reset();
@@ -573,6 +622,22 @@
       } catch (error) {
         err.textContent = error.message;
       }
+    });
+  })();
+</script>
+<script>
+  // GA click tracking: calls, texts, WhatsApp, and links into /panel-upgrades/.
+  (function () {
+    function track(name, params) { if (typeof gtag === 'function') gtag('event', name, params); }
+    document.addEventListener('click', function (e) {
+      var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+      if (!a) return;
+      var href = a.getAttribute('href') || '';
+      var src = document.body.getAttribute('data-page-source') || 'home';
+      if (href.indexOf('tel:') === 0) track('click_to_call', { page_source: src });
+      else if (href.indexOf('sms:') === 0) track('click_to_text', { page_source: src });
+      else if (/(^|\/\/)wa\.me\//.test(href)) track('click_whatsapp', { page_source: src });
+      else if (href.indexOf('/panel-upgrades/') === 0 || href.indexOf('https://voltsandwatts.net/panel-upgrades/') === 0) track('panel_cta_click', { page_source: src });
     });
   })();
 </script>
